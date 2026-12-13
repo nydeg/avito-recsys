@@ -1,0 +1,5 @@
+day,method,all,warm,cold
+-4,retrieval,0.173085,0.218559,0
+-4,lambdarank,0.189025,0.239192,0
+-3,retrieval,0.157935,0.20767,0
+-3,lambdarank,0.175442,0.23148,0

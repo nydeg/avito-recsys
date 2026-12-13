@@ -1,0 +1,8 @@
+numpy
+polars>=1.37
+numba
+pyarrow
+lightgbm
+matplotlib
+notebook
+nbformat
